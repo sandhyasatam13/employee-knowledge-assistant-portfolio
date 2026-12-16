@@ -52,3 +52,10 @@ flowchart TD
 - Context-grounded prompting to reduce unsupported answers.
 - API validation and dependency injection.
 
+## Source Code
+
+The implementation repository is maintained privately. This public portfolio provides an overview of the architecture, technologies and project capabilities.
+
+## Author
+
+.NET Full Stack Technical Lead | C# | ASP.NET Core | Angular | Azure | AI Engineering
